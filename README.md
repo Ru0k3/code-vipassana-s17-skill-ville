@@ -42,7 +42,7 @@ The Streamlit agent answered with 15 VIP carts at risk and $27,344.50 exposed. I
 
 ## Things that did not go cleanly
 
-The Colab notebook cells for BigFrames and Spark would not authenticate in Colab Enterprise, so I ran the same work as BigQuery SQL and labelled it that way in my notes. One Lab 5 setup script recreated a dataset and wiped the Lab 1 tables. I reloaded them and reapplied the descriptions. The BQML models were still being recreated when I wrote this. AlloyDB took about 39 minutes to create, which was most of the waiting time in Lab 4.
+The Colab notebook cells for BigFrames and Spark would not authenticate in Colab Enterprise, so I ran the same work as BigQuery SQL and labelled it that way in my notes. One Lab 5 setup script recreated a dataset and wiped the Lab 1 tables. I reloaded them and reapplied the descriptions. I recreated the BQML models after that and checked them again. The churn model came back at ROC-AUC 0.884. AlloyDB took about 39 minutes to create, which was most of the waiting time in Lab 4.
 
 ## Lab repos I used
 
