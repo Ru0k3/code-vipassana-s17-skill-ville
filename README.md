@@ -51,3 +51,22 @@ The Colab notebook cells for BigFrames and Spark would not authenticate in Colab
 - Lab 3: https://github.com/AbiramiSukumaran/project-03-borderless-lakehouse
 - Lab 4: https://github.com/AbiramiSukumaran/project-04-alloydb-lakehouse-sync
 - Lab 5: https://github.com/AbiramiSukumaran/project-05-adk-mcp-app
+
+## Keywords
+
+Code Vipassana, Season 17, Skill Ville, Google Cloud, BigQuery, BigQuery ML, Knowledge Catalog, Dataplex, BigLake, Apache Iceberg, AlloyDB, bigquery_fdw, alloydb_sync, ADK, MCP Toolbox, Streamlit, AuraRetail.
+
+## Lab names
+
+1. A Day in the Life of an Agentic Data Scientist
+2. Agent-Ready Data Prep
+3. Building a Borderless Lakehouse on Google Cloud
+4. Turning Lakehouse Insights into Millisecond Federated Transactions
+5. Building a multi-agent data app across the Data Science and Analytics Stack
+
+## Links
+
+Evidence repo: https://github.com/Ru0k3/code-vipassana-s17-skill-ville
+Pull request: https://github.com/AbiramiSukumaran/project-01-data-science-agent/pull/7
+Blog: https://github.com/Ru0k3/code-vipassana-s17-skill-ville/blob/main/blog.md
+PDF report: https://github.com/Ru0k3/code-vipassana-s17-skill-ville/blob/main/assets/code-vipassana-s17-lab-results.pdf
